@@ -8,7 +8,8 @@
 ## 🔗 Демо
 
 Посмотреть сайт вживую можно здесь: 
-👉 **[https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/](https://ВАШ_ЛОГИН.github.io/ИМЯ_РЕПОЗИТОРИЯ/)**
+👉 **[https://AnastasiyaSHar.github.io/monsters-landing/](https://AnastasiyaSHar.github.io/monsters-landing
+/)**
 
 *(Не забудьте заменить `ВАШ_ЛОГИН` и `ИМЯ_РЕПОЗИТОРИЯ` на свои данные)*
 
